@@ -1,0 +1,1813 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>台北市營造業職業工會｜台北市營建土木職業工會｜台北市模板工會 - 線上新入會申請</title>
+    <!-- 引入 Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 引入 Google Fonts (Noto Sans TC 與 Inter) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+    <!-- 引入 Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- 引入 Tone.js 產生柔和背景音樂（免外部音檔） -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.8.49/Tone.js"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Inter"', '"Noto Sans TC"', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#fef2f2',
+                            100: '#fee2e2',
+                            500: '#ef4444',
+                            600: '#dc2626',
+                            700: '#b91c1c',
+                            900: '#7f1d1d',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* 平滑捲動 */
+        html {
+            scroll-behavior: smooth;
+        }
+        /* 自訂捲軸樣式 */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-brand-100 selection:text-brand-900">
+
+    <!-- 導覽列 -->
+    <header class="sticky top-0 z-40 w-full bg-white/90 backdrop-blur-md border-b border-slate-200 shadow-sm">
+        <div class="max-w-6xl mx-auto px-3 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center min-h-[4.25rem] py-2 gap-2">
+                <!-- Logo 區塊 -->
+                <a href="#" class="flex items-center space-x-2 sm:space-x-2.5 group min-w-0">
+                    <div class="w-9 h-9 sm:w-10 sm:h-10 shrink-0 rounded-xl bg-brand-600 text-white flex items-center justify-center shadow-md group-hover:bg-brand-700 transition">
+                        <i data-lucide="hard-hat" class="w-5 h-5 sm:w-6 sm:h-6"></i>
+                    </div>
+                    <div class="min-w-0 leading-tight space-y-0.5">
+                        <span class="block text-xs sm:text-sm font-bold text-slate-900 truncate">台北市營造業職業工會</span>
+                        <span class="block text-[11px] sm:text-xs font-semibold text-slate-700 truncate">台北市營建土木職業工會</span>
+                        <span class="block text-[11px] sm:text-xs font-semibold text-slate-600 truncate">台北市模板工會</span>
+                    </div>
+                </a>
+
+                <!-- 電腦版導覽連結 -->
+                <nav class="hidden md:flex items-center space-x-6 text-sm font-medium text-slate-600 shrink-0">
+                    <a href="#benefits" data-i18n="nav_benefits" class="hover:text-brand-600 transition whitespace-nowrap">入會保障</a>
+                    <a href="#calculator" data-i18n="nav_calc" class="hover:text-brand-600 transition whitespace-nowrap">保費試算</a>
+                    <a href="#steps" data-i18n="nav_steps" class="hover:text-brand-600 transition whitespace-nowrap">申請流程</a>
+                    <a href="#apply-form" data-i18n="nav_apply" class="px-4 py-2 rounded-lg bg-brand-600 text-white hover:bg-brand-700 shadow-sm transition whitespace-nowrap">
+                        立即線上入會
+                    </a>
+                </nav>
+
+                <!-- 語言切換與手機版快速按鈕 -->
+                <div class="flex items-center space-x-1.5 sm:space-x-2 shrink-0">
+                    <button id="lang-toggle" type="button" class="px-2.5 py-1.5 text-xs sm:text-sm font-semibold rounded-lg border border-slate-300 text-slate-700 hover:bg-slate-100 transition flex items-center space-x-1 whitespace-nowrap">
+                        <i data-lucide="globe" class="w-3.5 h-3.5 sm:w-4 sm:h-4"></i>
+                        <span id="lang-toggle-text">EN</span>
+                    </button>
+                    <a href="#apply-form" data-i18n="nav_apply_short" class="md:hidden px-3 py-1.5 text-xs sm:text-sm font-medium rounded-lg bg-brand-600 text-white shadow-sm whitespace-nowrap">
+                        線上入會
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 主視覺區塊 (Hero Section) -->
+    <section class="relative overflow-hidden bg-slate-900 text-white">
+        <!-- 營造業氛圍背景大圖 -->
+        <img
+            src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1920&q=80"
+            alt="營造業工地施工與專業師傅"
+            onerror="this.style.display='none'"
+            class="absolute inset-0 w-full h-full object-cover object-center opacity-45"
+        />
+        <!-- 深色漸層遮罩，提升文字對比與質感 -->
+        <div class="absolute inset-0 bg-gradient-to-r from-slate-950/90 via-slate-900/75 to-brand-900/50"></div>
+
+        <div class="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-28 lg:py-32">
+            <div class="max-w-2xl">
+                <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-white/15 backdrop-blur-sm text-brand-100 text-xs sm:text-sm font-medium mb-6 border border-white/20">
+                    <span class="w-2 h-2 rounded-full bg-brand-500 animate-pulse"></span>
+                    <span data-i18n="hero_badge">營造業・裝修工程・點工師傅專屬保障</span>
+                </div>
+                <h1 data-i18n="hero_title" class="text-3xl sm:text-5xl font-bold tracking-tight leading-tight mb-6">
+                    守護工地每位職人，<br>最安心的職災與勞健保
+                </h1>
+                <p data-i18n="hero_desc" class="text-slate-200 text-base sm:text-lg leading-relaxed mb-8">
+                    無論您是泥作、水電、模板、鋼筋、油漆或室內裝修師傅，只要無固定雇主，皆可透過本工會加保勞保、健保與職災保險，享政府補助 40% 保費，上工更有保障。
+                </p>
+                <div class="flex flex-col sm:flex-row gap-3 sm:gap-4">
+                    <a href="#apply-form" class="inline-flex justify-center items-center px-6 py-3.5 rounded-xl bg-brand-500 text-slate-900 font-bold text-base shadow-lg hover:bg-brand-400 transition">
+                        <i data-lucide="file-pen-line" class="w-5 h-5 mr-2"></i>
+                        <span data-i18n="hero_cta_form">填寫新入會申請表</span>
+                    </a>
+                    <a href="#calculator" class="inline-flex justify-center items-center px-6 py-3.5 rounded-xl bg-white/10 text-white font-semibold text-base border border-white/25 hover:bg-white/20 backdrop-blur-sm transition">
+                        <i data-lucide="calculator" class="w-5 h-5 mr-2"></i>
+                        <span data-i18n="hero_cta_calc">試算每月勞健保費</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 入會三大保障 -->
+    <section id="benefits" class="py-16 sm:py-20 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+            <h2 data-i18n="benefits_title" class="text-2xl sm:text-3xl font-bold text-slate-900 mb-3">為什麼選擇職業工會加保？</h2>
+            <p data-i18n="benefits_subtitle" class="text-slate-600 text-sm sm:text-base">比起單純繳交國民年金，透過職業工會加保勞保享有更完整的給付項目與政府補助。</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <!-- 卡片 1 -->
+            <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 hover:shadow-md transition">
+                <div class="w-12 h-12 rounded-xl bg-blue-50 text-brand-600 flex items-center justify-center mb-4">
+                    <i data-lucide="badge-percent" class="w-6 h-6"></i>
+                </div>
+                <h3 data-i18n="benefit_1_title" class="text-lg font-bold text-slate-900 mb-2">政府補助 40% 保費</h3>
+                <p data-i18n="benefit_1_desc" class="text-slate-600 text-sm leading-relaxed">
+                    透過工會投保勞保與健保，您只需負擔 60% 保費，其餘 40% 由政府補助，大幅減輕每月的固定支出壓力。
+                </p>
+            </div>
+            <!-- 卡片 2 -->
+            <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 hover:shadow-md transition">
+                <div class="w-12 h-12 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center mb-4">
+                    <i data-lucide="heart-handshake" class="w-6 h-6"></i>
+                </div>
+                <h3 data-i18n="benefit_2_title" class="text-lg font-bold text-slate-900 mb-2">完整勞保給付權益</h3>
+                <p data-i18n="benefit_2_desc" class="text-slate-600 text-sm leading-relaxed">
+                    涵蓋生育給付、傷病給付、失能給付、死亡給付及老年年金（退休金），讓自由工作者同樣享有職災與生活保障。
+                </p>
+            </div>
+            <!-- 卡片 3 -->
+            <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 hover:shadow-md transition">
+                <div class="w-12 h-12 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center mb-4">
+                    <i data-lucide="shield-alert" class="w-6 h-6"></i>
+                </div>
+                <h3 data-i18n="benefit_3_title" class="text-lg font-bold text-slate-900 mb-2">工安訓練與職災協助</h3>
+                <p data-i18n="benefit_3_desc" class="text-slate-600 text-sm leading-relaxed">
+                    定期開辦營造業一般安全衛生教育訓練（6小時/3小時回訓），並提供職災理賠諮詢、法律協助與年度健檢補助。
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 互動式保費試算區 -->
+    <section id="calculator" class="py-12 bg-slate-100 border-y border-slate-200">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+            <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+                <div class="p-6 sm:p-8 border-b border-slate-100">
+                    <div class="flex items-center space-x-3 mb-2">
+                        <i data-lucide="calculator" class="w-6 h-6 text-brand-600"></i>
+                        <h2 data-i18n="calc_title" class="text-xl sm:text-2xl font-bold text-slate-900">116年勞保+健保保費收費標準</h2>
+                    </div>
+                    <p data-i18n="calc_subtitle" class="text-slate-600 text-sm">新入會皆投保最低投保薪資，投保高於基本薪資者（請提供勞保局投保薪資表）</p>
+
+                    <!-- 工會切換按鈕 -->
+                    <div class="mt-5 inline-flex flex-wrap gap-2 p-1 rounded-xl bg-slate-100 border border-slate-200" role="tablist" aria-label="選擇工會">
+                        <button type="button" id="union-tab-construction" data-union="construction" role="tab" aria-selected="true"
+                            class="union-tab px-4 py-2 rounded-lg text-sm font-semibold transition bg-brand-600 text-white shadow-sm">
+                            <span data-i18n="union_tab_construction">台北市營造業職業工會</span>
+                        </button>
+                        <button type="button" id="union-tab-civil" data-union="civil" role="tab" aria-selected="false"
+                            class="union-tab px-4 py-2 rounded-lg text-sm font-semibold transition text-slate-600 hover:text-slate-900">
+                            <span data-i18n="union_tab_civil">台北市營建土木職業工會</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="p-6 sm:p-8">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                        <div class="space-y-5">
+                            <div>
+                                <label for="calc-salary" data-i18n="calc_salary_label" class="block text-sm font-semibold text-slate-700 mb-2">選擇投保薪資級距</label>
+                                <select id="calc-salary" class="w-full rounded-xl border-slate-300 border px-4 py-3 text-sm bg-white focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none transition">
+                                    <option value="30900">30,900 元（116年最低投保薪資）</option>
+                                    <option value="33300">33,300 元</option>
+                                    <option value="38200">38,200 元</option>
+                                    <option value="42000">42,000 元</option>
+                                    <option value="43900">43,900 元</option>
+                                    <option value="45800">45,800 元</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label for="calc-dependents" data-i18n="calc_dep_label" class="block text-sm font-semibold text-slate-700 mb-2">健保依附眷屬人數</label>
+                                <select id="calc-dependents" class="w-full rounded-xl border-slate-300 border px-4 py-3 text-sm bg-white focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none transition">
+                                    <option value="0">0 人（僅本人）</option>
+                                    <option value="1">1 人</option>
+                                    <option value="2">2 人</option>
+                                    <option value="3">3 人以上（最多計 3 人）</option>
+                                </select>
+                            </div>
+
+                            <label class="flex items-start space-x-3 p-3.5 rounded-xl bg-slate-50 border border-slate-200 cursor-pointer hover:border-brand-500 transition">
+                                <input type="checkbox" id="calc-mutual" class="mt-0.5 w-4 h-4 rounded text-brand-600 focus:ring-brand-500 border-slate-300">
+                                <div class="text-sm">
+                                    <span data-i18n="calc_mutual_title" class="font-semibold text-slate-800 block">團保意外互助險，全體納保</span>
+                                    <span data-i18n="calc_mutual_desc" class="text-xs text-slate-500">每月 50 元（一次繳半年共 300 元）</span>
+                                </div>
+                            </label>
+                        </div>
+
+                        <!-- 試算結果卡片 -->
+                        <div class="bg-brand-50 rounded-2xl p-6 border border-brand-100">
+                            <div class="space-y-3 text-sm text-slate-700 border-b border-brand-200/70 pb-4 mb-4">
+                                <div class="flex justify-between">
+                                    <span data-i18n="res_labor_label">勞保費（含職災 / 月）</span>
+                                    <span id="res-labor" class="font-semibold text-slate-900">$ 2,294</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span data-i18n="res_health_label">健保費（含眷屬 / 月）</span>
+                                    <span id="res-health" class="font-semibold text-slate-900">$ 959</span>
+                                </div>
+                                <div id="res-mutual-row" class="hidden flex justify-between items-center">
+                                    <span data-i18n="res_mutual_label">團互助（月 / 半年 300）</span>
+                                    <span class="font-semibold text-slate-900 shrink-0">$ 50</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span data-i18n="res_dues_label">常年會費（月）</span>
+                                    <span class="font-semibold text-slate-900">$ 150</span>
+                                </div>
+                            </div>
+                            <div class="flex items-end justify-between">
+                                <div>
+                                    <p data-i18n="res_total_label" class="text-xs text-brand-700 font-medium mb-1">預估每月合計</p>
+                                    <p id="res-total" class="text-3xl font-bold text-brand-900">$ 3,403</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 底部備註說明 -->
+                    <div class="mt-6 pt-5 border-t border-slate-100 text-sm text-slate-700 space-y-1.5">
+                        <p id="calc-current-union" class="font-semibold text-brand-700">目前試算工會：台北市營造業職業工會</p>
+                        <p data-i18n="calc_note_1">※首次入會另收一次性入會費$500元</p>
+                        <p data-i18n="calc_note_2">※團保意外互助險，全體納保每月50元(一次繳半年共300元)</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 費用說明卡片 -->
+            <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 sm:p-8">
+                <h3 data-i18n="fee_info_title" class="text-lg font-bold text-slate-900 mb-4 flex items-center">
+                    <i data-lucide="info" class="w-5 h-5 mr-2 text-brand-600 shrink-0"></i>
+                    費用說明（116年最低投保薪資 30,900）
+                </h3>
+                <ol class="list-decimal list-inside space-y-2 text-sm sm:text-base text-slate-700 leading-relaxed mb-5">
+                    <li data-i18n="fee_info_1">入會費 500 元（兩年內入退會只收一次）</li>
+                    <li data-i18n="fee_info_2">會費 $150 元 / 每月（經常會費 113 + 福利金 37）</li>
+                    <li data-i18n="fee_info_3">勞保費（最低投保薪資 30,900 元）$2,294 元 / 每月（含職災保費）</li>
+                    <li data-i18n="fee_info_4">健保費（最低投保薪資 30,900 元）$959 元 / 每月</li>
+                    <li data-i18n="fee_info_5">團體意外險 $50 / 月（每年 6、12 月收一次 $300 元）</li>
+                </ol>
+                <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 text-sm text-slate-700 leading-relaxed space-y-1">
+                    <p data-i18n="fee_info_note_1" class="font-medium text-slate-800">新入會須預繳 2 個月的會費及保費，會先暫收 $7,700 元，如有眷屬保費另計。</p>
+                    <p data-i18n="fee_info_note_2" class="text-slate-600">（勞保費以日計算，費用計算為投保當天往後計算到 30 日，多繳的費用會抵繳下期保費。）</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 申請流程 -->
+    <section id="steps" class="py-16 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+            <h2 data-i18n="steps_title" class="text-2xl sm:text-3xl font-bold text-slate-900 mb-3">線上入會加保流程</h2>
+            <p data-i18n="steps_subtitle" class="text-slate-600 text-sm sm:text-base">線上填寫申請後，無須親自跑一趟，專人將透過官方 LINE 與電話協助您完成後續照會與加保。</p>
+        </div>
+
+        <div class="bg-white rounded-3xl shadow-sm border border-slate-200 p-6 sm:p-10">
+            <div class="flex flex-col md:flex-row gap-6 md:gap-8 items-stretch">
+                <!-- 左側直式標題條（電腦版顯示） -->
+                <div class="hidden md:flex flex-col items-center justify-center bg-brand-50 border border-brand-100 rounded-2xl px-4 py-8 text-brand-700 shrink-0">
+                    <i data-lucide="list-checks" class="w-6 h-6 mb-4 text-brand-600"></i>
+                    <span data-i18n="steps_side_title" class="font-bold text-lg tracking-[0.35em]" style="writing-mode: vertical-rl;">線上入會加保流程</span>
+                </div>
+
+                <!-- 右側 7 步驟流程卡片 -->
+                <div class="flex-1 flex flex-col items-center">
+                    <!-- 步驟 1 -->
+                    <div class="w-full flex items-center gap-4 bg-slate-50 border border-slate-200 rounded-2xl px-5 py-4 shadow-sm hover:border-brand-300 transition">
+                        <div class="w-9 h-9 rounded-full bg-brand-600 text-white font-bold flex items-center justify-center shrink-0 text-sm">1</div>
+                        <i data-lucide="file-pen-line" class="w-5 h-5 text-brand-600 shrink-0"></i>
+                        <span data-i18n="step_1_title" class="font-bold text-slate-900 text-sm sm:text-base">填寫入會申請表單</span>
+                    </div>
+
+                    <div class="w-0.5 h-4 bg-brand-200 relative flex items-center justify-center"></div>
+
+                    <!-- 步驟 2 -->
+                    <div class="w-full flex items-center gap-4 bg-emerald-50/70 border border-emerald-200 rounded-2xl px-5 py-4 shadow-sm hover:border-emerald-300 transition">
+                        <div class="w-9 h-9 rounded-full bg-emerald-600 text-white font-bold flex items-center justify-center shrink-0 text-sm">2</div>
+                        <i data-lucide="message-circle" class="w-5 h-5 text-emerald-600 shrink-0"></i>
+                        <div>
+                            <p data-i18n="step_2_title" class="font-bold text-slate-900 text-sm sm:text-base">官方 Line</p>
+                            <p data-i18n="step_2_desc" class="text-xs sm:text-sm text-slate-600">提供入會者姓名及行動電話</p>
+                            <p data-i18n="step_2_highlight" class="text-xs sm:text-sm font-bold text-orange-500 mt-0.5">並回傳申請書</p>
+                        </div>
+                    </div>
+
+                    <div class="w-0.5 h-4 bg-brand-200"></div>
+
+                    <!-- 步驟 3 -->
+                    <div class="w-full flex items-center gap-4 bg-slate-50 border border-slate-200 rounded-2xl px-5 py-4 shadow-sm hover:border-brand-300 transition">
+                        <div class="w-9 h-9 rounded-full bg-brand-600 text-white font-bold flex items-center justify-center shrink-0 text-sm">3</div>
+                        <i data-lucide="phone-call" class="w-5 h-5 text-brand-600 shrink-0"></i>
+                        <span data-i18n="step_3_title" class="font-bold text-slate-900 text-sm sm:text-base">等候小編電話照會本人（請留意來電）</span>
+                    </div>
+
+                    <div class="w-0.5 h-4 bg-brand-200"></div>
+
+                    <!-- 步驟 4 -->
+                    <div class="w-full flex items-center gap-4 bg-emerald-50/70 border border-emerald-200 rounded-2xl px-5 py-4 shadow-sm hover:border-emerald-300 transition">
+                        <div class="w-9 h-9 rounded-full bg-emerald-600 text-white font-bold flex items-center justify-center shrink-0 text-sm">4</div>
+                        <i data-lucide="link-2" class="w-5 h-5 text-emerald-600 shrink-0"></i>
+                        <span data-i18n="step_4_title" class="font-bold text-slate-900 text-sm sm:text-base">小編傳送繳費連結</span>
+                    </div>
+
+                    <div class="w-0.5 h-4 bg-brand-200"></div>
+
+                    <!-- 步驟 5 -->
+                    <div class="w-full flex items-center gap-4 bg-slate-50 border border-slate-200 rounded-2xl px-5 py-4 shadow-sm hover:border-brand-300 transition">
+                        <div class="w-9 h-9 rounded-full bg-brand-600 text-white font-bold flex items-center justify-center shrink-0 text-sm">5</div>
+                        <i data-lucide="camera" class="w-5 h-5 text-brand-600 shrink-0"></i>
+                        <span data-i18n="step_5_title" class="font-bold text-slate-900 text-sm sm:text-base">拍照或截圖回傳繳費收據</span>
+                    </div>
+
+                    <div class="w-0.5 h-4 bg-brand-200"></div>
+
+                    <!-- 步驟 6 -->
+                    <div class="w-full flex items-center gap-4 bg-emerald-600 text-white border border-emerald-700 rounded-2xl px-5 py-4 shadow-md">
+                        <div class="w-9 h-9 rounded-full bg-white text-emerald-700 font-bold flex items-center justify-center shrink-0 text-sm">6</div>
+                        <i data-lucide="badge-check" class="w-5 h-5 text-amber-300 shrink-0"></i>
+                        <span data-i18n="step_6_title" class="font-bold text-sm sm:text-base">完成加保小編傳送投保證明</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 線上新入會申請表單 -->
+    <section id="apply-form" class="py-12 pb-24 max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-white rounded-3xl shadow-lg border border-slate-200 overflow-hidden">
+            <div class="bg-brand-600 px-6 sm:px-8 py-6 text-white">
+                <h2 data-i18n="form_title" class="text-xl sm:text-2xl font-bold mb-1">新會員入會申請表</h2>
+                <p data-i18n="form_subtitle" class="text-brand-100 text-sm">請詳實填寫以下資訊，標示 <span class="text-amber-300 font-bold">*</span> 為必填欄位。</p>
+            </div>
+
+            <form id="union-form" class="p-6 sm:p-8 space-y-6" novalidate>
+                <!-- 選擇申請入會工會分頁 -->
+                <div>
+                    <label data-i18n="form_union_label" class="block text-sm font-bold text-slate-900 mb-2">選擇申請入會工會 <span class="text-rose-500">*</span></label>
+                    <div class="inline-flex flex-wrap gap-2 p-1 rounded-xl bg-slate-100 border border-slate-200 w-full sm:w-auto" role="tablist" aria-label="選擇申請入會工會">
+                        <button type="button" id="form-union-tab-construction" data-form-union="construction" role="tab" aria-selected="true"
+                            class="form-union-tab flex-1 sm:flex-none px-4 py-2.5 rounded-lg text-sm font-semibold transition bg-brand-600 text-white shadow-sm">
+                            <span data-i18n="union_tab_construction">台北市營造業職業工會</span>
+                        </button>
+                        <button type="button" id="form-union-tab-civil" data-form-union="civil" role="tab" aria-selected="false"
+                            class="form-union-tab flex-1 sm:flex-none px-4 py-2.5 rounded-lg text-sm font-semibold transition text-slate-600 hover:text-slate-900">
+                            <span data-i18n="union_tab_civil">台北市營建土木職業工會</span>
+                        </button>
+                    </div>
+                    <input type="hidden" id="selectedUnion" name="unionName" value="台北市營造業職業工會">
+                </div>
+
+                <!-- 基本資料區塊 -->
+                <div>
+                    <h3 class="text-base font-bold text-slate-900 pb-2 border-b border-slate-200 mb-4 flex items-center">
+                        <i data-lucide="user" class="w-4 h-4 mr-2 text-brand-600"></i>
+                        <span data-i18n="form_sec_1">申請人基本資料</span>
+                    </h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label for="fullName" class="block text-sm font-medium text-slate-700 mb-1"><span data-i18n="lbl_name">姓名</span> <span class="text-rose-500">*</span></label>
+                            <input type="text" id="fullName" name="fullName" required placeholder="例如：王小明"
+                                class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none transition">
+                        </div>
+                        <div>
+                            <label for="idNumber" class="block text-sm font-medium text-slate-700 mb-1"><span data-i18n="lbl_id">身分證字號</span> <span class="text-rose-500">*</span></label>
+                            <input type="text" id="idNumber" name="idNumber" required maxlength="10" placeholder="例如：A123456789"
+                                class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm uppercase focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none transition">
+                        </div>
+                        <div>
+                            <label for="birthDate" class="block text-sm font-medium text-slate-700 mb-1"><span data-i18n="lbl_birth">出生年月日</span> <span class="text-rose-500">*</span></label>
+                            <input type="date" id="birthDate" name="birthDate" required
+                                class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none transition">
+                        </div>
+                        <div>
+                            <label for="phone" class="block text-sm font-medium text-slate-700 mb-1"><span data-i18n="lbl_phone">聯絡手機</span> <span class="text-rose-500">*</span></label>
+                            <input type="tel" id="phone" name="phone" required placeholder="0912-345-678"
+                                class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none transition">
+                        </div>
+                        <div class="sm:col-span-2">
+                            <label for="email" class="block text-sm font-medium text-slate-700 mb-1"><span data-i18n="lbl_email">電子信箱（選填）</span></label>
+                            <input type="email" id="email" name="email" placeholder="example@mail.com"
+                                class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none transition">
+                        </div>
+                        <div class="sm:col-span-2">
+                            <label for="address" class="block text-sm font-medium text-slate-700 mb-1"><span data-i18n="lbl_address">通訊地(與戶籍地相同可不填)</span></label>
+                            <input type="text" id="address" name="address" placeholder="請輸入縣市、區、路街巷弄門牌號碼"
+                                class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none transition">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 工作與投保資訊區塊 -->
+                <div>
+                    <h3 class="text-base font-bold text-slate-900 pb-2 border-b border-slate-200 mb-4 flex items-center">
+                        <i data-lucide="briefcase" class="w-4 h-4 mr-2 text-brand-600"></i>
+                        <span data-i18n="form_sec_2">工作內容與投保設定</span>
+                    </h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div class="sm:col-span-2">
+                            <label for="jobCategory" class="block text-sm font-medium text-slate-700 mb-1"><span data-i18n="lbl_job">從事營造工種類別</span> <span class="text-rose-500">*</span></label>
+                            <select id="jobCategory" name="jobCategory" required
+                                class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm bg-white focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none transition">
+                                <option value="">-- 請選擇您從事的工種 --</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="salaryLevel" class="block text-sm font-medium text-slate-700 mb-1"><span data-i18n="lbl_salary">希望投保薪資級距</span> <span class="text-rose-500">*</span></label>
+                            <select id="salaryLevel" name="salaryLevel" required onchange="toggleSalaryWarning()"
+                                class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm bg-white focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none transition">
+                                <option value="30900">30,900 元（116年最低級距）</option>
+                                <option value="33300">33,300 元</option>
+                                <option value="38200">38,200 元</option>
+                                <option value="42000">42,000 元</option>
+                                <option value="43900">43,900 元</option>
+                                <option value="45800">45,800 元</option>
+                            </select>
+                            <p id="salary-level-warning" style="display: none;" class="mt-2 text-xs font-semibold text-amber-800 bg-amber-50 border border-amber-300 rounded-lg px-3 py-2 items-center">
+                                <i data-lucide="alert-triangle" class="w-4 h-4 mr-1.5 shrink-0 text-amber-600"></i>
+                                <span data-i18n="salary_warning">請提供勞保局投保薪資表</span>
+                            </p>
+                        </div>
+                        <div>
+                            <label for="billingCycle" class="block text-sm font-medium text-slate-700 mb-1"><span data-i18n="lbl_cycle">繳費週期選擇</span> <span class="text-rose-500">*</span></label>
+                            <select id="billingCycle" name="billingCycle" required
+                                class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm bg-white focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none transition">
+                                <option value="季繳（每3個月）">季繳（每 3 個月）</option>
+                                <option value="半年繳（每6個月）">半年繳（每 6 個月）</option>
+                                <option value="年繳（每12個月）">年繳（每 12 個月）</option>
+                            </select>
+                        </div>
+                        <div class="sm:col-span-2">
+                            <label for="dependentsCount" class="block text-sm font-medium text-slate-700 mb-1">
+                                <span data-i18n="lbl_dependents">眷屬加保人數</span>
+                            </label>
+                            <p data-i18n="lbl_dependents_desc" class="text-xs text-slate-500 mb-1.5">眷屬加保第四人(含第4人)起，健保免計費，最多僅收三口眷屬健保費</p>
+                            <select id="dependentsCount" name="dependentsCount" onchange="toggleDependentsWarning()"
+                                class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm bg-white focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none transition">
+                                <option value="0">0（僅本人）</option>
+                                <option value="1">1</option>
+                                <option value="2">2</option>
+                                <option value="3">3</option>
+                                <option value="4人以上">4人以上（最多僅計 3 口費用）</option>
+                            </select>
+                            <p id="dependents-warning" style="display: none;" class="mt-2 text-xs font-semibold text-amber-800 bg-amber-50 border border-amber-300 rounded-lg px-3 py-2 items-start">
+                                <i data-lucide="alert-triangle" class="w-4 h-4 mr-1.5 mt-0.5 shrink-0 text-amber-600"></i>
+                                <span data-i18n="dependents_warning">需另外提供眷屬的身份證正反面或戶口名簿二擇一(滿十八歲需另提供學生證)</span>
+                            </p>
+                        </div>
+                        <div class="sm:col-span-2">
+                            <label for="workDesc" data-i18n="lbl_workdesc" class="block text-sm font-medium text-slate-700 mb-1">工作內容簡述（選填）</label>
+                            <textarea id="workDesc" name="workDesc" rows="2" placeholder="例如：主要於大台北地區承接住宅泥作與防水工程"
+                                class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none transition resize-none"></textarea>
+                        </div>
+                        <div class="sm:col-span-2">
+                            <label class="flex items-start space-x-3 p-3.5 rounded-xl bg-amber-50/70 border border-amber-200 cursor-pointer hover:border-amber-400 transition">
+                                <input type="checkbox" id="occupationalAccidentOnly" name="occupationalAccidentOnly" class="mt-0.5 w-4 h-4 rounded text-brand-600 focus:ring-brand-500 border-slate-300">
+                                <span data-i18n="lbl_oa_only" class="text-sm font-semibold text-slate-800">已領取老年給付—投保職災</span>
+                            </label>
+                        </div>
+                        <div class="sm:col-span-2">
+                            <label data-i18n="lbl_id_photos" class="block text-sm font-medium text-slate-700 mb-2">身分證正本拍照上傳（正面與反面） <span class="text-rose-500">*</span></label>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <!-- 身分證正面 -->
+                                <div class="relative rounded-xl border-2 border-dashed border-slate-300 bg-slate-50 p-4 text-center hover:border-brand-500 transition">
+                                    <input type="file" id="idFrontInput" accept="image/*" capture="environment" class="sr-only">
+                                    <label for="idFrontInput" id="idFrontLabel" class="cursor-pointer flex flex-col items-center justify-center space-y-2 py-2">
+                                        <div class="w-11 h-11 rounded-full bg-brand-50 text-brand-600 flex items-center justify-center">
+                                            <i data-lucide="camera" class="w-5 h-5"></i>
+                                        </div>
+                                        <span data-i18n="btn_id_front" class="text-sm font-semibold text-slate-800">拍攝 / 上傳身分證正面</span>
+                                        <span data-i18n="id_photo_hint" class="text-xs text-slate-500">手機點擊可直接開啟相機</span>
+                                    </label>
+                                    <div id="idFrontPreviewWrap" class="hidden relative">
+                                        <img id="idFrontPreview" alt="身分證正面預覽" class="w-full h-36 object-cover rounded-lg border border-slate-200">
+                                        <button type="button" id="removeIdFront" data-i18n="btn_retake"
+                                            class="mt-2 px-3 py-1 rounded-lg bg-slate-800/85 hover:bg-slate-900 text-white text-xs font-medium transition">
+                                            重拍 / 更換
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <!-- 身分證反面 -->
+                                <div class="relative rounded-xl border-2 border-dashed border-slate-300 bg-slate-50 p-4 text-center hover:border-brand-500 transition">
+                                    <input type="file" id="idBackInput" accept="image/*" capture="environment" class="sr-only">
+                                    <label for="idBackInput" id="idBackLabel" class="cursor-pointer flex flex-col items-center justify-center space-y-2 py-2">
+                                        <div class="w-11 h-11 rounded-full bg-brand-50 text-brand-600 flex items-center justify-center">
+                                            <i data-lucide="camera" class="w-5 h-5"></i>
+                                        </div>
+                                        <span data-i18n="btn_id_back" class="text-sm font-semibold text-slate-800">拍攝 / 上傳身分證反面</span>
+                                        <span data-i18n="id_photo_hint" class="text-xs text-slate-500">手機點擊可直接開啟相機</span>
+                                    </label>
+                                    <div id="idBackPreviewWrap" class="hidden relative">
+                                        <img id="idBackPreview" alt="身分證反面預覽" class="w-full h-36 object-cover rounded-lg border border-slate-200">
+                                        <button type="button" id="removeIdBack" data-i18n="btn_retake"
+                                            class="mt-2 px-3 py-1 rounded-lg bg-slate-800/85 hover:bg-slate-900 text-white text-xs font-medium transition">
+                                            重拍 / 更換
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="sm:col-span-2">
+                            <div class="flex items-center justify-between mb-1">
+                                <label data-i18n="lbl_signature" class="block text-sm font-medium text-slate-700">電子簽名（請於框內親筆簽名） <span class="text-rose-500">*</span></label>
+                                <button type="button" id="clear-signature" data-i18n="btn_clear_sig"
+                                    class="text-xs font-medium text-brand-600 hover:text-brand-700 underline underline-offset-2 transition">
+                                    清除重簽
+                                </button>
+                            </div>
+                            <div class="relative rounded-xl border-2 border-dashed border-slate-300 bg-slate-50 overflow-hidden touch-none">
+                                <canvas id="signature-pad" class="block w-full h-40 cursor-crosshair bg-white"></canvas>
+                                <p id="signature-placeholder" data-i18n="sig_placeholder"
+                                    class="pointer-events-none absolute inset-0 flex items-center justify-center text-sm text-slate-400 select-none">
+                                    請使用滑鼠或手指在此處簽名
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 線上辦理入會加保規定確認勾選（依圖片替換為 7 項） -->
+                <div class="bg-slate-50 rounded-xl p-5 border border-slate-200 space-y-4">
+                    <h4 class="text-sm sm:text-base font-bold text-slate-900">
+                        <span data-i18n="agree_title">線上辦理入會加保請先詳閱以下規定</span> <span class="text-rose-500">*</span>
+                    </h4>
+                    <div class="space-y-3.5">
+                        <label class="flex items-start space-x-3 cursor-pointer">
+                            <input type="checkbox" id="agree1" required class="agree-checkbox mt-1 w-4 h-4 shrink-0 rounded text-brand-600 focus:ring-brand-500 border-slate-300">
+                            <span data-i18n="agree_1" class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+                                本人贊同貴會宗旨，自願加入會員，願遵守本會收繳費用管理辦法，按時繳納會費、勞、健保費。如要轉換投保單位或退會退保，請辦理退保手續，避免勞健保重複加保產生費用及滯納金
+                            </span>
+                        </label>
+                        <label class="flex items-start space-x-3 cursor-pointer">
+                            <input type="checkbox" id="agree2" required class="agree-checkbox mt-1 w-4 h-4 shrink-0 rounded text-brand-600 focus:ring-brand-500 border-slate-300">
+                            <span data-i18n="agree_2" class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+                                本人聲明無帶病投保之情事，提交之資料真實無誤，若致貴會登載不實，致所生影響與貴會無涉。
+                            </span>
+                        </label>
+                        <label class="flex items-start space-x-3 cursor-pointer">
+                            <input type="checkbox" id="agree3" required class="agree-checkbox mt-1 w-4 h-4 shrink-0 rounded text-brand-600 focus:ring-brand-500 border-slate-300">
+                            <span data-i18n="agree_3" class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+                                入會滿一年或調薪滿一年即可申請於次月一日起調高投保薪資，惟經勞保局審核通過始可生效。
+                            </span>
+                        </label>
+                        <label class="flex items-start space-x-3 cursor-pointer">
+                            <input type="checkbox" id="agree4" required class="agree-checkbox mt-1 w-4 h-4 shrink-0 rounded text-brand-600 focus:ring-brand-500 border-slate-300">
+                            <span data-i18n="agree_4" class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+                                線上加保非填表日生效，由工會與勞保局審核後始生效力
+                            </span>
+                        </label>
+                        <label class="flex items-start space-x-3 cursor-pointer">
+                            <input type="checkbox" id="agree5" required class="agree-checkbox mt-1 w-4 h-4 shrink-0 rounded text-brand-600 focus:ring-brand-500 border-slate-300">
+                            <span data-i18n="agree_5" class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+                                本人及眷屬加保若領有身心障礙證明或其他補助身分，首次加保為全額收取費用，待勞、健保局核定其身份再予以退款或抵扣下期保費。
+                            </span>
+                        </label>
+                        <label class="flex items-start space-x-3 cursor-pointer">
+                            <input type="checkbox" id="agree6" required class="agree-checkbox mt-1 w-4 h-4 shrink-0 rounded text-brand-600 focus:ring-brand-500 border-slate-300">
+                            <span data-i18n="agree_6" class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+                                本人已知若已領取老年給付後，仍實際從事工作，需主動到會加保職災險
+                            </span>
+                        </label>
+                        <label class="flex items-start space-x-3 cursor-pointer">
+                            <input type="checkbox" id="agree7" required class="agree-checkbox mt-1 w-4 h-4 shrink-0 rounded text-brand-600 focus:ring-brand-500 border-slate-300">
+                            <span data-i18n="agree_7" class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+                                本人知情同意所列之勞工職業衛生安全相關資料供統計或學術研究使用，並確保資料之隱私與機密性。
+                            </span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- 錯誤訊息提示區 -->
+                <div id="form-error" class="hidden rounded-xl bg-rose-50 border border-rose-200 text-rose-700 px-4 py-3 text-sm flex items-center">
+                    <i data-lucide="alert-circle" class="w-4 h-4 mr-2 shrink-0"></i>
+                    <span id="form-error-text">請檢查必填欄位是否填寫完整。</span>
+                </div>
+
+                <!-- 送出按鈕 -->
+                <button type="submit" id="submit-btn" class="w-full py-3.5 px-6 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-bold text-base shadow-md hover:shadow-lg transition flex items-center justify-center disabled:opacity-60 disabled:cursor-not-allowed">
+                    <i data-lucide="send" class="w-5 h-5 mr-2"></i>
+                    <span id="submit-btn-text" data-i18n="submit_btn">送出新入會申請</span>
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- 頁尾資訊 -->
+    <footer class="bg-slate-900 text-slate-400 py-10">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm">
+            <div class="text-center md:text-left space-y-3">
+                <div class="space-y-0.5">
+                    <p data-i18n="footer_union_1_name" class="font-bold text-white text-sm sm:text-base">台北市營造業營造業工會 / 模板業工會</p>
+                    <p data-i18n="footer_union_1_addr" class="text-xs">台北市萬華區環河南路二段37號</p>
+                    <p class="text-xs">📞 02-2382-1688 ｜ ✉️ <a href="mailto:chiubowbow@gmail.com" class="hover:text-white underline underline-offset-2 transition">chiubowbow@gmail.com</a></p>
+                </div>
+                <div class="space-y-0.5">
+                    <p data-i18n="footer_union_2_name" class="font-bold text-white text-sm sm:text-base">台北市營建土木職業工會</p>
+                    <p data-i18n="footer_union_2_addr" class="text-xs">台北市萬華區桂林路157號</p>
+                    <p class="text-xs">📞 02-2309-8351 ｜ ✉️ <a href="mailto:bowbowchiu@gmail.com" class="hover:text-white underline underline-offset-2 transition">bowbowchiu@gmail.com</a></p>
+                </div>
+                <p data-i18n="footer_hours" class="text-xs pt-1 text-slate-300">服務時間：週一至週五 08:00 - 17:00</p>
+            </div>
+            <div data-i18n="footer_copy" class="text-xs text-slate-500">
+                © 2026 台北市營造業職業工會・台北市營建土木職業工會・台北市模板工會 版權所有
+            </div>
+        </div>
+    </footer>
+
+    <!-- 浮動背景音樂開關按鈕 -->
+    <button id="bgm-toggle" type="button" aria-label="切換背景音樂"
+        class="fixed bottom-5 right-5 z-40 flex items-center space-x-2 px-4 py-2.5 rounded-full bg-slate-900/90 hover:bg-slate-800 text-white shadow-lg border border-white/15 backdrop-blur-md transition active:scale-95">
+        <i id="bgm-icon" data-lucide="volume-x" class="w-4 h-4 text-slate-300"></i>
+        <span id="bgm-text" class="text-xs font-medium tracking-wide">開啟音樂</span>
+    </button>
+
+    <!-- 自訂申請成功 Modal 彈窗（取代 alert） -->
+    <div id="success-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/60 backdrop-blur-sm p-4">
+        <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-8 text-center shadow-2xl transform transition-all">
+            <div class="w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto mb-4">
+                <i data-lucide="check-circle-2" class="w-9 h-9"></i>
+            </div>
+            <h3 data-i18n="modal_title" class="text-2xl font-bold text-slate-900 mb-2">申請已成功送出！</h3>
+            <div class="text-slate-600 text-sm leading-relaxed mb-6 space-y-2 text-left bg-slate-50/80 p-4 rounded-xl border border-slate-200">
+                <p data-i18n="modal_hours" class="font-semibold text-brand-700">線上辦理業務時間：星期一～星期五 AM 9:00 ～ PM 4:00</p>
+                <p>
+                    <span data-i18n="modal_thanks_prefix">感謝 </span><strong id="modal-name" class="text-slate-900"></strong><span data-i18n="modal_thanks_suffix"> 的申請，我們已收到您的新入會資料。</span>
+                </p>
+                <p data-i18n="modal_body">營業時間內會依現場業務為優先，敬請見諒並耐心等候會務人員電話照會（請留意來電），完成繳費後，即完成入會！</p>
+                <p data-i18n="modal_urgent_note" class="text-xs text-slate-500 pt-1 border-t border-slate-200/80">※ 線上申辦僅提供便利性服務，若為急件、限期處理者，仍建議親洽本會現場辦理，以確保即時作業。</p>
+            </div>
+            <div class="bg-slate-50 rounded-xl p-3 text-xs text-slate-500 mb-4 border border-slate-200">
+                <span data-i18n="modal_ref_label">申請編號：</span><span id="modal-ref" class="font-mono font-bold text-slate-800">U2026122401</span>
+            </div>
+            <!-- 申請表單圖片預覽區（方便手機版長按儲存） -->
+            <div id="receipt-preview-container" class="hidden mb-4 text-center">
+                <p data-i18n="modal_preview_hint" class="text-xs text-amber-700 bg-amber-50 border border-amber-200 rounded-lg px-3 py-1.5 mb-2">
+                    ※ 手機版若無法自動下載，請<strong>長按下方圖片</strong>選擇「儲存影像」或截圖保存
+                </p>
+                <div class="max-h-48 overflow-y-auto rounded-xl border border-slate-200 bg-slate-50 p-1">
+                    <img id="receipt-preview-img" alt="申請表單確認單預覽" class="w-full h-auto rounded-lg">
+                </div>
+            </div>
+            <div class="space-y-3">
+                <button id="download-receipt-btn" type="button" class="w-full py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold transition flex items-center justify-center shadow-sm">
+                    <i data-lucide="download" class="w-4 h-4 mr-2"></i>
+                    <span data-i18n="modal_download">下載申請表單圖片</span>
+                </button>
+                <button id="close-modal" data-i18n="modal_close" class="w-full py-3 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-semibold transition">
+                    我知道了，返回頁面
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // 初始化 Lucide 圖示
+        lucide.createIcons();
+
+        // === 多語系切換邏輯 (繁體中文 / English) ===
+        let currentLang = 'zh';
+        const I18N = {
+            zh: {
+                nav_benefits: '入會保障',
+                nav_calc: '保費試算',
+                nav_steps: '申請流程',
+                nav_apply: '立即線上入會',
+                nav_apply_short: '線上入會',
+                hero_badge: '營造業・裝修工程・點工師傅專屬保障',
+                hero_title: '守護工地每位職人，<br>最安心的職災與勞健保',
+                hero_desc: '無論您是泥作、水電、模板、鋼筋、油漆或室內裝修師傅，只要無固定雇主，皆可透過本工會加保勞保、健保與職災保險，享政府補助 40% 保費，上工更有保障。',
+                hero_cta_form: '填寫新入會申請表',
+                hero_cta_calc: '試算每月勞健保費',
+                benefits_title: '為什麼選擇職業工會加保？',
+                benefits_subtitle: '比起單純繳交國民年金，透過職業工會加保勞保享有更完整的給付項目與政府補助。',
+                benefit_1_title: '政府補助 40% 保費',
+                benefit_1_desc: '透過工會投保勞保與健保，您只需負擔 60% 保費，其餘 40% 由政府補助，大幅減輕每月的固定支出壓力。',
+                benefit_2_title: '完整勞保給付權益',
+                benefit_2_desc: '涵蓋生育給付、傷病給付、失能給付、死亡給付及老年年金（退休金），讓自由工作者同樣享有職災與生活保障。',
+                benefit_3_title: '工安訓練與職災協助',
+                benefit_3_desc: '定期開辦營造業一般安全衛生教育訓練（6小時/3小時回訓），並提供職災理賠諮詢、法律協助與年度健檢補助。',
+                calc_title: '116年勞保+健保保費收費標準',
+                calc_subtitle: '新入會皆投保最低投保薪資，投保高於基本薪資者（請提供勞保局投保薪資表）',
+                union_tab_construction: '台北市營造業職業工會',
+                union_tab_civil: '台北市營建土木職業工會',
+                calc_current_union_prefix: '目前試算工會：',
+                calc_salary_label: '選擇投保薪資級距',
+                calc_dep_label: '健保依附眷屬人數',
+                calc_mutual_title: '團保意外互助險，全體納保',
+                calc_mutual_desc: '每月 50 元（一次繳半年共 300 元）',
+                res_labor_label: '勞保費（含職災 / 月）',
+                res_health_label: '健保費（含眷屬 / 月）',
+                res_mutual_label: '團互助（月 / 半年 300）',
+                res_dues_label: '常年會費（月）',
+                res_total_label: '預估每月合計',
+                calc_note_1: '※首次入會另收一次性入會費$500元',
+                calc_note_2: '※團保意外互助險，全體納保每月50元(一次繳半年共300元)',
+                fee_info_title: '費用說明（116年最低投保薪資 30,900）',
+                fee_info_1: '入會費 500 元（兩年內入退會只收一次）',
+                fee_info_2: '會費 $150 元 / 每月（經常會費 113 + 福利金 37）',
+                fee_info_3: '勞保費（最低投保薪資 30,900 元）$2,294 元 / 每月（含職災保費）',
+                fee_info_4: '健保費（最低投保薪資 30,900 元）$959 元 / 每月',
+                fee_info_5: '團體意外險 $50 / 月（每年 6、12 月收一次 $300 元）',
+                fee_info_note_1: '新入會須預繳 2 個月的會費及保費，會先暫收 $7,700 元，如有眷屬保費另計。',
+                fee_info_note_2: '（勞保費以日計算，費用計算為投保當天往後計算到 30 日，多繳的費用會抵繳下期保費。）',
+                steps_title: '線上入會加保流程',
+                steps_subtitle: '線上填寫申請後，無須親自跑一趟，專人將透過官方 LINE 與電話協助您完成後續照會與加保。',
+                steps_side_title: '線上入會加保流程',
+                step_1_title: '填寫入會申請表單',
+                step_2_title: '官方 Line',
+                step_2_desc: '提供入會者姓名及行動電話',
+                step_2_highlight: '並回傳申請書',
+                step_3_title: '等候小編電話照會本人（請留意來電）',
+                step_4_title: '小編傳送繳費連結',
+                step_5_title: '拍照或截圖回傳繳費收據',
+                step_6_title: '完成加保小編傳送投保證明',
+                form_title: '新會員入會申請表',
+                form_subtitle: '請詳實填寫以下資訊，標示 <span class="text-amber-300 font-bold">*</span> 為必填欄位。',
+                form_union_label: '選擇申請入會工會 <span class="text-rose-500">*</span>',
+                form_sec_1: '申請人基本資料',
+                form_sec_2: '工作內容與投保設定',
+                lbl_name: '姓名',
+                lbl_id: '身分證字號',
+                lbl_birth: '出生年月日',
+                lbl_phone: '聯絡手機',
+                lbl_email: '電子信箱（選填）',
+                lbl_address: '通訊地(與戶籍地相同可不填)',
+                lbl_job: '從事營造工種類別',
+                lbl_salary: '希望投保薪資級距',
+                salary_warning: '請提供勞保局投保薪資表',
+                lbl_cycle: '繳費週期選擇',
+                lbl_dependents: '眷屬加保人數',
+                lbl_dependents_desc: '眷屬加保第四人(含第4人)起，健保免計費，最多僅收三口眷屬健保費',
+                dependents_warning: '需另外提供眷屬的身份證正反面或戶口名簿二擇一(滿十八歲需另提供學生證)',
+                lbl_workdesc: '工作內容簡述（選填）',
+                lbl_oa_only: '已領取老年給付—投保職災',
+                lbl_id_photos: '身分證正本拍照上傳（正面與反面） <span class="text-rose-500">*</span>',
+                btn_id_front: '拍攝 / 上傳身分證正面',
+                btn_id_back: '拍攝 / 上傳身分證反面',
+                id_photo_hint: '手機點擊可直接開啟相機',
+                btn_retake: '重拍 / 更換',
+                lbl_signature: '電子簽名（請於框內親筆簽名） <span class="text-rose-500">*</span>',
+                btn_clear_sig: '清除重簽',
+                sig_placeholder: '請使用滑鼠或手指在此處簽名',
+                agree_title: '線上辦理入會加保請先詳閱以下規定',
+                agree_1: '本人贊同貴會宗旨，自願加入會員，願遵守本會收繳費用管理辦法，按時繳納會費、勞、健保費。如要轉換投保單位或退會退保，請辦理退保手續，避免勞健保重複加保產生費用及滯納金',
+                agree_2: '本人聲明無帶病投保之情事，提交之資料真實無誤，若致貴會登載不實，致所生影響與貴會無涉。',
+                agree_3: '入會滿一年或調薪滿一年即可申請於次月一日起調高投保薪資，惟經勞保局審核通過始可生效。',
+                agree_4: '線上加保非填表日生效，由工會與勞保局審核後始生效力',
+                agree_5: '本人及眷屬加保若領有身心障礙證明或其他補助身分，首次加保為全額收取費用，待勞、健保局核定其身份再予以退款或抵扣下期保費。',
+                agree_6: '本人已知若已領取老年給付後，仍實際從事工作，需主動到會加保職災險',
+                agree_7: '本人知情同意所列之勞工職業衛生安全相關資料供統計或學術研究使用，並確保資料之隱私與機密性。',
+                submit_btn: '送出新入會申請',
+                footer_union_1_name: '台北市營造業營造業工會 / 模板業工會',
+                footer_union_1_addr: '台北市萬華區環河南路二段37號',
+                footer_union_2_name: '台北市營建土木職業工會',
+                footer_union_2_addr: '台北市萬華區桂林路157號',
+                footer_hours: '服務時間：週一至週五 08:00 - 17:00',
+                footer_copy: '© 2026 台北市營造業職業工會・台北市營建土木職業工會・台北市模板工會 版權所有',
+                modal_title: '申請已成功送出！',
+                modal_hours: '線上辦理業務時間：星期一～星期五 AM 9:00 ～ PM 4:00',
+                modal_thanks_prefix: '感謝 ',
+                modal_thanks_suffix: ' 的申請，我們已收到您的新入會資料。',
+                modal_body: '營業時間內會依現場業務為優先，敬請見諒並耐心等候會務人員電話照會（請留意來電），完成繳費後，即完成入會！',
+                modal_urgent_note: '※ 線上申辦僅提供便利性服務，若為急件、限期處理者，仍建議親洽本會現場辦理，以確保即時作業。',
+                modal_ref_label: '申請編號：',
+                modal_preview_hint: '※ 手機版若無法自動下載，請<strong>長按下方圖片</strong>選擇「儲存影像」或截圖保存',
+                modal_download: '下載申請表單圖片',
+                modal_close: '我知道了，返回頁面'
+            },
+            en: {
+                nav_benefits: 'Benefits',
+                nav_calc: 'Fee Calculator',
+                nav_steps: 'How to Join',
+                nav_apply: 'Apply Online',
+                nav_apply_short: 'Apply',
+                hero_badge: 'For Construction, Renovation & Independent Trade Workers',
+                hero_title: 'Protecting Every Builder,<br>Trusted Labor & Health Insurance',
+                hero_desc: 'Whether you work in masonry, plumbing, carpentry, rebar, painting, or interior renovation without a fixed employer, join our union for Labor, Health, and Occupational Accident Insurance with a 40% government subsidy.',
+                hero_cta_form: 'Fill Out Application Form',
+                hero_cta_calc: 'Calculate Monthly Fees',
+                benefits_title: 'Why Join Our Occupational Union?',
+                benefits_subtitle: 'Enjoy broader coverage and government subsidies compared to the National Pension.',
+                benefit_1_title: '40% Government Subsidy',
+                benefit_1_desc: 'You pay only 60% of Labor and Health Insurance premiums; the government covers the remaining 40%.',
+                benefit_2_title: 'Full Labor Insurance Benefits',
+                benefit_2_desc: 'Covers maternity, injury/sickness, disability, death, and old-age pension benefits for self-employed workers.',
+                benefit_3_title: 'Safety Training & Claims Help',
+                benefit_3_desc: 'Regular occupational safety training courses, injury claim consulting, legal assistance, and annual health check subsidies.',
+                calc_title: '2027 Labor & Health Insurance Fee Standard',
+                calc_subtitle: 'New members start at the minimum insured salary. If higher, please provide your Bureau of Labor Insurance salary record.',
+                union_tab_construction: 'Taipei Construction Workers Union',
+                union_tab_civil: 'Taipei Civil Engineering Workers Union',
+                calc_current_union_prefix: 'Selected Union: ',
+                calc_salary_label: 'Select Insured Salary Tier',
+                calc_dep_label: 'Health Insurance Dependents',
+                calc_mutual_title: 'Group Accident Mutual Insurance (All Members)',
+                calc_mutual_desc: 'NT$50 / month (NT$300 billed semi-annually)',
+                res_labor_label: 'Labor Insurance (incl. Accident)',
+                res_health_label: 'Health Insurance (incl. Dep.)',
+                res_mutual_label: 'Group Mutual Aid (monthly)',
+                res_dues_label: 'Union Dues (monthly)',
+                res_total_label: 'Estimated Monthly Total',
+                calc_note_1: '※ One-time initiation fee of NT$500 applies for new members.',
+                calc_note_2: '※ Group Accident Mutual Insurance for all members: NT$50/month (NT$300 billed semi-annually).',
+                fee_info_title: 'Fee Details (2027 Min. Insured Salary: NT$30,900)',
+                fee_info_1: 'Initiation Fee: NT$500 (charged once within 2 years of joining/withdrawing)',
+                fee_info_2: 'Union Dues: NT$150 / month (Regular fee NT$113 + Welfare fund NT$37)',
+                fee_info_3: 'Labor Insurance (min. salary NT$30,900): NT$2,294 / month (incl. Occupational Accident Insurance)',
+                fee_info_4: 'Health Insurance (min. salary NT$30,900): NT$959 / month',
+                fee_info_5: 'Group Accident Insurance: NT$50 / month (NT$300 collected in June & December)',
+                fee_info_note_1: 'New members must prepay 2 months of dues and premiums. An initial deposit of NT$7,700 is collected (dependent fees excluded).',
+                fee_info_note_2: '(Labor insurance is prorated daily from the enrollment date to the 30th; any overpayment will be credited toward the next billing cycle.)',
+                steps_title: 'Online Enrollment Process',
+                steps_subtitle: 'No in-person visit required. Our staff will assist you through official LINE and a verification call.',
+                steps_side_title: 'Enrollment Process',
+                step_1_title: 'Fill out the membership application form',
+                step_2_title: 'Official LINE',
+                step_2_desc: 'Provide applicant name and mobile phone number',
+                step_2_highlight: 'and return the application form',
+                step_3_title: 'Wait for a phone verification call from our staff',
+                step_4_title: 'Staff sends the payment link',
+                step_5_title: 'Take a photo or screenshot to return the payment receipt',
+                step_6_title: 'Enrollment completed; staff sends proof of insurance',
+                form_title: 'New Member Application Form',
+                form_subtitle: 'Please fill in all details accurately. Fields marked with <span class="text-amber-300 font-bold">*</span> are required.',
+                form_union_label: 'Select Union to Join <span class="text-rose-500">*</span>',
+                form_sec_1: 'Applicant Information',
+                form_sec_2: 'Work & Insurance Settings',
+                lbl_name: 'Full Name',
+                lbl_id: 'National ID / ARC Number',
+                lbl_birth: 'Date of Birth',
+                lbl_phone: 'Mobile Phone',
+                lbl_email: 'Email Address (Optional)',
+                lbl_address: 'Mailing Address (Optional if same as registered address)',
+                lbl_job: 'Construction Trade Category',
+                lbl_salary: 'Preferred Insured Salary Tier',
+                salary_warning: 'Please provide your Bureau of Labor Insurance salary record.',
+                lbl_cycle: 'Billing Cycle',
+                lbl_dependents: 'Number of Dependents to Enroll',
+                lbl_dependents_desc: 'From the 4th dependent onward, no additional Health Insurance fee is charged (capped at 3 dependents).',
+                dependents_warning: 'Please additionally provide either the front & back of the dependent\'s National ID or a household registration transcript (a student ID is also required if aged 18 or older).',
+                lbl_workdesc: 'Brief Work Description (Optional)',
+                lbl_oa_only: 'Received Old-Age Benefits — Enroll in Occupational Accident Insurance Only',
+                lbl_id_photos: 'National ID Original Photos (Front & Back) <span class="text-rose-500">*</span>',
+                btn_id_front: 'Take / Upload ID Front',
+                btn_id_back: 'Take / Upload ID Back',
+                id_photo_hint: 'Tap on mobile to open camera',
+                btn_retake: 'Retake / Replace',
+                lbl_signature: 'Electronic Signature (Please sign below) <span class="text-rose-500">*</span>',
+                btn_clear_sig: 'Clear',
+                sig_placeholder: 'Sign here using mouse or finger',
+                agree_title: 'Please read and agree to the following regulations before applying online',
+                agree_1: 'I agree with the union’s mission, voluntarily join as a member, and will comply with fee regulations by paying dues and Labor/Health Insurance on time. To switch units or withdraw, I will complete withdrawal procedures to avoid duplicate charges or penalties.',
+                agree_2: 'I declare that I am not enrolling with a pre-existing undisclosed illness and that all submitted information is true and accurate. The union bears no responsibility for consequences arising from false declarations.',
+                agree_3: 'After one year of membership or one year since the last adjustment, I may apply to raise my insured salary effective the 1st of the following month, subject to approval by the Bureau of Labor Insurance.',
+                agree_4: 'Online enrollment does not take effect on the submission date; coverage begins only after review and approval by the union and the Bureau of Labor Insurance.',
+                agree_5: 'If I or my dependents hold disability certificates or other subsidy qualifications, full fees will be charged initially, with refunds or credits applied after official verification.',
+                agree_6: 'I understand that if I continue working after receiving old-age benefits, I must proactively visit the union to enroll in Occupational Accident Insurance.',
+                agree_7: 'I consent to the listed occupational health and safety data being used for statistical or academic research while ensuring data privacy and confidentiality.',
+                submit_btn: 'Submit Application',
+                footer_union_1_name: 'Taipei City Construction Workers Union / Formwork Union',
+                footer_union_1_addr: 'No. 37, Sec. 2, Huanhe S. Rd., Wanhua Dist., Taipei City',
+                footer_union_2_name: 'Taipei City Civil Engineering Workers Union',
+                footer_union_2_addr: 'No. 157, Guilin Rd., Wanhua Dist., Taipei City',
+                footer_hours: 'Hours: Mon - Fri 08:00 - 17:00',
+                footer_copy: '© 2026 Taipei City Construction Workers Union. All rights reserved.',
+                modal_title: 'Application Submitted!',
+                modal_hours: 'Online Service Hours: Mon - Fri, 9:00 AM - 4:00 PM',
+                modal_thanks_prefix: 'Thank you, ',
+                modal_thanks_suffix: '. We have received your application.',
+                modal_body: 'During business hours, walk-in services are prioritized. Thank you for your patience while awaiting a verification call from our staff (please watch for incoming calls). Your membership will be complete upon payment!',
+                modal_urgent_note: '※ Online application is for convenience only. For urgent or time-sensitive requests, please visit our office in person to ensure timely processing.',
+                modal_ref_label: 'Reference ID: ',
+                modal_preview_hint: '※ On mobile, if auto-download fails, <strong>long-press the image below</strong> to save it or take a screenshot.',
+                modal_download: 'Download Application Image',
+                modal_close: 'Got it, Return to Page'
+            }
+        };
+
+        const langToggle = document.getElementById('lang-toggle');
+        const langToggleText = document.getElementById('lang-toggle-text');
+
+        function applyLanguage(lang) {
+            currentLang = lang;
+            const dict = I18N[lang];
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (dict[key]) {
+                    el.innerHTML = dict[key];
+                }
+            });
+            langToggleText.textContent = lang === 'zh' ? 'EN' : '繁中';
+            document.getElementById('bgm-text').textContent = isBgmPlaying
+                ? (lang === 'zh' ? '播放中' : 'Playing')
+                : (lang === 'zh' ? '開啟音樂' : 'Music Off');
+            if (typeof updateCalculator === 'function') {
+                updateCalculator();
+            }
+        }
+
+        langToggle.addEventListener('click', () => {
+            applyLanguage(currentLang === 'zh' ? 'en' : 'zh');
+        });
+
+        // === 保費試算邏輯（依據 116 年台北市營造業／營建土木職業工會級距表） ===
+        const UNION_CONFIG = {
+            construction: {
+                nameZh: '台北市營造業職業工會',
+                nameEn: 'Taipei Construction Workers Union',
+                salaries: [30900, 33300, 38200, 42000, 43900, 45800],
+                table: {
+                    30900: { labor: 2294, health: 959, totals: [3403, 4362, 5321, 6280] },
+                    33300: { labor: 2472, health: 1033, totals: [3655, 4688, 5721, 6754] },
+                    38200: { labor: 2835, health: 1185, totals: [4170, 5355, 6540, 7725] },
+                    42000: { labor: 3117, health: 1303, totals: [4570, 5873, 7176, 8479] },
+                    43900: { labor: 3258, health: 1362, totals: [4770, 6132, 7494, 8856] },
+                    45800: { labor: 3400, health: 1421, totals: [4971, 6392, 7813, 9234] }
+                }
+            },
+            civil: {
+                nameZh: '台北市營建土木職業工會',
+                nameEn: 'Taipei Civil Engineering Workers Union',
+                salaries: [30900, 33300, 36300, 40100, 43900, 45800],
+                table: {
+                    30900: { labor: 2294, health: 959, totals: [3403, 4362, 5321, 6280] },
+                    33300: { labor: 2472, health: 1033, totals: [3655, 4688, 5721, 6754] },
+                    36300: { labor: 2695, health: 1126, totals: [3971, 5097, 6223, 7349] },
+                    40100: { labor: 2976, health: 1244, totals: [4370, 5614, 6858, 8102] },
+                    43900: { labor: 3258, health: 1362, totals: [4770, 6132, 7494, 8856] },
+                    45800: { labor: 3400, health: 1421, totals: [4971, 6392, 7813, 9234] }
+                }
+            }
+        };
+        let currentUnion = 'construction';
+
+        const calcSalary = document.getElementById('calc-salary');
+        const calcDependents = document.getElementById('calc-dependents');
+        const calcMutual = document.getElementById('calc-mutual');
+        const resLabor = document.getElementById('res-labor');
+        const resHealth = document.getElementById('res-health');
+        const resMutualRow = document.getElementById('res-mutual-row');
+        const resTotal = document.getElementById('res-total');
+        const calcCurrentUnion = document.getElementById('calc-current-union');
+        const unionTabs = document.querySelectorAll('.union-tab');
+
+        // 依據目前選擇的工會更新投保薪資下拉選單
+        function renderSalaryOptions() {
+            const unionInfo = UNION_CONFIG[currentUnion];
+            const prevValue = parseInt(calcSalary.value, 10);
+            calcSalary.innerHTML = '';
+            unionInfo.salaries.forEach((sal, idx) => {
+                const opt = document.createElement('option');
+                opt.value = sal;
+                if (idx === 0) {
+                    opt.textContent = currentLang === 'zh'
+                        ? `${sal.toLocaleString()} 元（116年最低投保薪資）`
+                        : `NT$ ${sal.toLocaleString()} (2027 Min. Salary)`;
+                } else {
+                    opt.textContent = currentLang === 'zh'
+                        ? `${sal.toLocaleString()} 元`
+                        : `NT$ ${sal.toLocaleString()}`;
+                }
+                calcSalary.appendChild(opt);
+            });
+            // 若新工會包含原本選中的級距則保留，否則預設選最低級距
+            calcSalary.value = unionInfo.salaries.includes(prevValue) ? prevValue : unionInfo.salaries[0];
+        }
+
+        // 統一更新試算區與入會申請表的工會分頁、級距與工種
+        function setActiveUnion(unionKey) {
+            currentUnion = unionKey;
+            currentFormUnion = unionKey;
+
+            // 更新試算區分頁樣式
+            unionTabs.forEach(btn => {
+                const isActive = btn.getAttribute('data-union') === unionKey;
+                btn.setAttribute('aria-selected', isActive ? 'true' : 'false');
+                btn.classList.toggle('bg-brand-600', isActive);
+                btn.classList.toggle('text-white', isActive);
+                btn.classList.toggle('shadow-sm', isActive);
+                btn.classList.toggle('text-slate-600', !isActive);
+            });
+
+            // 更新表單區分頁樣式
+            formUnionTabs.forEach(btn => {
+                const isActive = btn.getAttribute('data-form-union') === unionKey;
+                btn.setAttribute('aria-selected', isActive ? 'true' : 'false');
+                btn.classList.toggle('bg-brand-600', isActive);
+                btn.classList.toggle('text-white', isActive);
+                btn.classList.toggle('shadow-sm', isActive);
+                btn.classList.toggle('text-slate-600', !isActive);
+            });
+
+            // 更新隱藏欄位、工種、試算級距與表單級距
+            const info = UNION_CONFIG[unionKey];
+            if (selectedUnionInput && info) {
+                selectedUnionInput.value = info.nameZh;
+            }
+            renderSalaryOptions();
+            updateCalculator();
+            renderFormSalaryOptions();
+            renderJobCategories();
+            if (typeof toggleSalaryWarning === 'function') toggleSalaryWarning();
+            if (typeof toggleDependentsWarning === 'function') toggleDependentsWarning();
+        }
+
+        // 切換工會分頁（試算區）
+        unionTabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                setActiveUnion(tab.getAttribute('data-union'));
+            });
+        });
+
+        // 依據官方級距表精準計算每月費用
+        function updateCalculator() {
+            const unionInfo = UNION_CONFIG[currentUnion];
+            const salary = parseInt(calcSalary.value, 10);
+            const dependents = Math.min(parseInt(calcDependents.value, 10), 3);
+            const includeMutual = calcMutual.checked;
+            const row = unionInfo.table[salary];
+            if (!row) return;
+
+            if (calcCurrentUnion && unionInfo) {
+                const prefix = I18N[currentLang].calc_current_union_prefix || '目前試算工會：';
+                calcCurrentUnion.textContent = prefix + (currentLang === 'zh' ? unionInfo.nameZh : unionInfo.nameEn);
+            }
+
+            const laborFee = row.labor;
+            const healthFee = row.health * (1 + dependents);
+            const mutualFee = includeMutual ? 50 : 0;
+            const total = row.totals[dependents] + mutualFee;
+
+            resLabor.textContent = `$ ${laborFee.toLocaleString()}`;
+            resHealth.textContent = `$ ${healthFee.toLocaleString()}`;
+            resMutualRow.classList.toggle('hidden', !includeMutual);
+            resMutualRow.classList.toggle('flex', includeMutual);
+            resTotal.textContent = `$ ${total.toLocaleString()}`;
+        }
+
+        calcSalary.addEventListener('change', updateCalculator);
+        calcDependents.addEventListener('change', updateCalculator);
+        calcMutual.addEventListener('change', updateCalculator);
+        // 頁面載入先執行一次
+        renderSalaryOptions();
+        updateCalculator();
+
+        // === 表單驗證與送出邏輯 ===
+        // Google Apps Script 網頁應用程式 URL
+        const GAS_WEB_APP_URL = 'https://script.google.com/macros/s/AKfycbwlHofDZCCDdoujvfIsbkTollWxnJdne3iHdSqqXJM7Y0Awjfmei80tk9KwHm7Lw-Yu/exec';
+
+        // === 身分證正反面拍照 / 上傳預覽邏輯 ===
+        let idFrontData = '';
+        let idBackData = '';
+
+        function setupIdUpload(inputId, labelId, wrapId, previewId, removeBtnId, onUpdate) {
+            const input = document.getElementById(inputId);
+            const label = document.getElementById(labelId);
+            const wrap = document.getElementById(wrapId);
+            const preview = document.getElementById(previewId);
+            const removeBtn = document.getElementById(removeBtnId);
+
+            input.addEventListener('change', (e) => {
+                const file = e.target.files && e.target.files[0];
+                if (!file) return;
+                const reader = new FileReader();
+                reader.onload = (ev) => {
+                    const dataUrl = ev.target.result;
+                    preview.src = dataUrl;
+                    label.classList.add('hidden');
+                    wrap.classList.remove('hidden');
+                    onUpdate(dataUrl);
+                };
+                reader.readAsDataURL(file);
+            });
+
+            removeBtn.addEventListener('click', () => {
+                input.value = '';
+                preview.src = '';
+                wrap.classList.add('hidden');
+                label.classList.remove('hidden');
+                onUpdate('');
+            });
+
+            return function reset() {
+                input.value = '';
+                preview.src = '';
+                wrap.classList.add('hidden');
+                label.classList.remove('hidden');
+                onUpdate('');
+            };
+        }
+
+        const resetIdFront = setupIdUpload('idFrontInput', 'idFrontLabel', 'idFrontPreviewWrap', 'idFrontPreview', 'removeIdFront', (val) => { idFrontData = val; });
+        const resetIdBack = setupIdUpload('idBackInput', 'idBackLabel', 'idBackPreviewWrap', 'idBackPreview', 'removeIdBack', (val) => { idBackData = val; });
+
+        // === 電子簽名板 (Canvas) 互動邏輯 ===
+        const sigCanvas = document.getElementById('signature-pad');
+        const sigPlaceholder = document.getElementById('signature-placeholder');
+        const clearSigBtn = document.getElementById('clear-signature');
+        const sigCtx = sigCanvas.getContext('2d');
+        let isDrawing = false;
+        let hasSignature = false;
+
+        function resizeSignatureCanvas() {
+            const rect = sigCanvas.getBoundingClientRect();
+            if (rect.width === 0 || rect.height === 0) return;
+            const dpr = window.devicePixelRatio || 1;
+            sigCanvas.width = rect.width * dpr;
+            sigCanvas.height = rect.height * dpr;
+            sigCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+            sigCtx.lineWidth = 2.5;
+            sigCtx.lineCap = 'round';
+            sigCtx.lineJoin = 'round';
+            sigCtx.strokeStyle = '#0f172a';
+            hasSignature = false;
+            sigPlaceholder.classList.remove('hidden');
+        }
+
+        function getCanvasPoint(e) {
+            const rect = sigCanvas.getBoundingClientRect();
+            const clientX = e.touches ? e.touches[0].clientX : e.clientX;
+            const clientY = e.touches ? e.touches[0].clientY : e.clientY;
+            return { x: clientX - rect.left, y: clientY - rect.top };
+        }
+
+        function startDraw(e) {
+            e.preventDefault();
+            isDrawing = true;
+            const pt = getCanvasPoint(e);
+            sigCtx.beginPath();
+            sigCtx.moveTo(pt.x, pt.y);
+            hasSignature = true;
+            sigPlaceholder.classList.add('hidden');
+        }
+
+        function drawMove(e) {
+            if (!isDrawing) return;
+            e.preventDefault();
+            const pt = getCanvasPoint(e);
+            sigCtx.lineTo(pt.x, pt.y);
+            sigCtx.stroke();
+        }
+
+        function endDraw() {
+            isDrawing = false;
+        }
+
+        sigCanvas.addEventListener('mousedown', startDraw);
+        sigCanvas.addEventListener('mousemove', drawMove);
+        window.addEventListener('mouseup', endDraw);
+        sigCanvas.addEventListener('touchstart', startDraw, { passive: false });
+        sigCanvas.addEventListener('touchmove', drawMove, { passive: false });
+        sigCanvas.addEventListener('touchend', endDraw);
+
+        function clearSignature() {
+            const rect = sigCanvas.getBoundingClientRect();
+            sigCtx.clearRect(0, 0, rect.width, rect.height);
+            hasSignature = false;
+            sigPlaceholder.classList.remove('hidden');
+        }
+
+        clearSigBtn.addEventListener('click', clearSignature);
+        window.addEventListener('resize', resizeSignatureCanvas);
+        // 初始化簽名板尺寸
+        resizeSignatureCanvas();
+
+        // === 表單工會切換分頁邏輯 ===
+        const JOB_CATEGORIES = {
+            construction: [
+                '1、鷹架搭建工',
+                '2、混合水泥工',
+                '3、模板工',
+                '4、鋼筋鐵工',
+                '5、吊車（安全起重）',
+                '6、砌磚工',
+                '7、木工',
+                '8、水管裝置工',
+                '9、電氣裝置工',
+                '10、油漆工',
+                '11、防水防漏工',
+                '12、挖土機工',
+                '13、室內裝潢/修繕',
+                '14、鋁門窗/玻璃',
+                '15、板金工',
+                '16、修繕工',
+                '17、磚瓦工',
+                '18、營造雜工'
+            ],
+            civil: [
+                '1、拆除',
+                '2、打石',
+                '3、擋土牆',
+                '4、隧道',
+                '5、吊車',
+                '6、挖土機',
+                '7、混合水泥',
+                '8、貼磁磚',
+                '9、模板',
+                '10、鋼筋鐵工',
+                '11、油漆',
+                '12、鷹架',
+                '13、水電',
+                '14、玻璃/鋁門窗',
+                '15、室內裝潢修繕',
+                '16、防水防漏',
+                '17、下水道',
+                '18、灌漿',
+                '19、焊接板金',
+                '20、營造雜工（不限於上述，若無法歸類請選此項）'
+            ]
+        };
+
+        let currentFormUnion = 'construction';
+        const formUnionTabs = document.querySelectorAll('.form-union-tab');
+        const selectedUnionInput = document.getElementById('selectedUnion');
+        const jobCategorySelect = document.getElementById('jobCategory');
+
+        function renderJobCategories() {
+            if (!jobCategorySelect) return;
+            const list = JOB_CATEGORIES[currentFormUnion] || [];
+            const placeholder = currentLang === 'zh'
+                ? '-- 請選擇您從事的工種 --'
+                : '-- Select your trade category --';
+            jobCategorySelect.innerHTML = `<option value="">${placeholder}</option>`;
+            list.forEach(item => {
+                const opt = document.createElement('option');
+                opt.value = item;
+                opt.textContent = item;
+                jobCategorySelect.appendChild(opt);
+            });
+        }
+
+        // 依據表單目前選擇的工會更新「希望投保薪資級距」下拉選單
+        function renderFormSalaryOptions() {
+            const salarySelect = document.getElementById('salaryLevel');
+            if (!salarySelect) return;
+            const unionInfo = UNION_CONFIG[currentFormUnion];
+            if (!unionInfo) return;
+            const prevValue = parseInt(salarySelect.value, 10);
+            salarySelect.innerHTML = '';
+            unionInfo.salaries.forEach((sal, idx) => {
+                const opt = document.createElement('option');
+                opt.value = sal;
+                if (idx === 0) {
+                    opt.textContent = currentLang === 'zh'
+                        ? `${sal.toLocaleString()} 元（116年最低級距）`
+                        : `NT$ ${sal.toLocaleString()} (2027 Min. Tier)`;
+                } else {
+                    opt.textContent = currentLang === 'zh'
+                        ? `${sal.toLocaleString()} 元`
+                        : `NT$ ${sal.toLocaleString()}`;
+                }
+                salarySelect.appendChild(opt);
+            });
+            salarySelect.value = unionInfo.salaries.includes(prevValue) ? prevValue : unionInfo.salaries[0];
+            if (typeof toggleSalaryWarning === 'function') {
+                toggleSalaryWarning();
+            }
+        }
+
+        formUnionTabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                setActiveUnion(tab.getAttribute('data-form-union'));
+            });
+        });
+
+        // 初始化載入預設工會的工種清單與級距
+        renderFormSalaryOptions();
+        renderJobCategories();
+
+        // === 希望投保薪資級距高於 30,900 時顯示提示 ===
+        const salaryLevelSelect = document.getElementById('salaryLevel');
+        const salaryLevelWarning = document.getElementById('salary-level-warning');
+
+        function toggleSalaryWarning() {
+            const sel = document.getElementById('salaryLevel');
+            const warn = document.getElementById('salary-level-warning');
+            if (!sel || !warn) return;
+            const val = parseInt(sel.value, 10);
+            warn.style.display = val > 30900 ? 'flex' : 'none';
+        }
+
+        if (salaryLevelSelect) {
+            salaryLevelSelect.addEventListener('change', toggleSalaryWarning);
+            toggleSalaryWarning();
+        }
+
+        // === 眷屬加保人數超過 0 時顯示提示 ===
+        const dependentsCountSelect = document.getElementById('dependentsCount');
+        const dependentsWarning = document.getElementById('dependents-warning');
+
+        function toggleDependentsWarning() {
+            const sel = document.getElementById('dependentsCount');
+            const warn = document.getElementById('dependents-warning');
+            if (!sel || !warn) return;
+            warn.style.display = sel.value !== '0' ? 'flex' : 'none';
+        }
+
+        if (dependentsCountSelect) {
+            dependentsCountSelect.addEventListener('change', toggleDependentsWarning);
+            toggleDependentsWarning();
+        }
+
+        // 表單與彈窗元素
+        const form = document.getElementById('union-form');
+        const formError = document.getElementById('form-error');
+        const formErrorText = document.getElementById('form-error-text');
+        const submitBtn = document.getElementById('submit-btn');
+        const submitBtnText = document.getElementById('submit-btn-text');
+        const successModal = document.getElementById('success-modal');
+        const modalName = document.getElementById('modal-name');
+        const modalRef = document.getElementById('modal-ref');
+        const downloadReceiptBtn = document.getElementById('download-receipt-btn');
+        const receiptPreviewContainer = document.getElementById('receipt-preview-container');
+        const receiptPreviewImg = document.getElementById('receipt-preview-img');
+        const closeModalBtn = document.getElementById('close-modal');
+        let lastSubmittedData = null;
+        let lastReceiptDataUrl = '';
+        let lastReceiptFilename = '';
+
+        // 預先繪製申請表單圖片（避免手機瀏覽器阻擋非同步 click 下載）
+        function buildApplicationImage(data, onReady) {
+            const canvas = document.createElement('canvas');
+            const width = 900;
+            const rows = [
+                ['申請編號', data.refId],
+                ['申請工會', data.unionName],
+                ['申請時間', data.submitTime],
+                ['姓名', data.fullName],
+                ['身分證字號', data.idNumber],
+                ['出生年月日', data.birthDate],
+                ['聯絡手機', data.phone],
+                ['電子信箱', data.email || '未填寫'],
+                ['通訊地址', data.address || '同戶籍地'],
+                ['從事工種類別', data.jobCategory],
+                ['希望投保薪資', `${Number(data.salaryLevel).toLocaleString()} 元`],
+                ['繳費週期', data.billingCycle],
+                ['眷屬加保人數', `${data.dependentsCount} 人`],
+                ['已領取老年給付—投保職災', data.occupationalAccidentOnly],
+                ['工作內容簡述', data.workDesc || '未填寫']
+            ];
+
+            // 取得 7 項同意規定文字
+            const agreements = [
+                I18N.zh.agree_1,
+                I18N.zh.agree_2,
+                I18N.zh.agree_3,
+                I18N.zh.agree_4,
+                I18N.zh.agree_5,
+                I18N.zh.agree_6,
+                I18N.zh.agree_7
+            ];
+
+            // 文字自動換行輔助函式
+            const tempCtx = canvas.getContext('2d');
+            tempCtx.font = '15px "Noto Sans TC", sans-serif';
+            const maxTextWidth = width - 130;
+            const wrapLines = (text) => {
+                const lines = [];
+                let currentLine = '';
+                for (let i = 0; i < text.length; i++) {
+                    const testLine = currentLine + text[i];
+                    if (tempCtx.measureText(testLine).width > maxTextWidth && currentLine.length > 0) {
+                        lines.push(currentLine);
+                        currentLine = text[i];
+                    } else {
+                        currentLine = testLine;
+                    }
+                }
+                if (currentLine) lines.push(currentLine);
+                return lines;
+            };
+
+            const wrappedAgreements = agreements.map((text, idx) => wrapLines(`☑ ${idx + 1}. ${text}`));
+            const totalAgreeLines = wrappedAgreements.reduce((sum, lines) => sum + lines.length, 0);
+            const agreeLineHeight = 23;
+            const agreeSectionHeight = 56 + totalAgreeLines * agreeLineHeight + (agreements.length * 6) + 20;
+
+            const rowHeight = 46;
+            const headerHeight = 120;
+            const sigSectionHeight = 190;
+            const footerHeight = 60;
+            const height = headerHeight + rows.length * rowHeight + agreeSectionHeight + sigSectionHeight + footerHeight + 50;
+
+            canvas.width = width;
+            canvas.height = height;
+            const ctx = canvas.getContext('2d');
+
+            // 背景
+            ctx.fillStyle = '#ffffff';
+            ctx.fillRect(0, 0, width, height);
+
+            // 頂部標題列
+            ctx.fillStyle = '#dc2626';
+            ctx.fillRect(0, 0, width, headerHeight);
+            ctx.fillStyle = '#ffffff';
+            ctx.font = 'bold 30px "Noto Sans TC", sans-serif';
+            ctx.fillText(data.unionName, 40, 52);
+            ctx.font = '500 20px "Noto Sans TC", sans-serif';
+            ctx.fillStyle = '#fee2e2';
+            ctx.fillText('線上新入會申請表單確認單', 40, 90);
+
+            // 資料列
+            let y = headerHeight + 20;
+            rows.forEach((pair, index) => {
+                ctx.fillStyle = index % 2 === 0 ? '#f8fafc' : '#ffffff';
+                ctx.fillRect(40, y, width - 80, rowHeight);
+
+                ctx.strokeStyle = '#e2e8f0';
+                ctx.lineWidth = 1;
+                ctx.strokeRect(40, y, width - 80, rowHeight);
+
+                ctx.fillStyle = '#475569';
+                ctx.font = 'bold 18px "Noto Sans TC", sans-serif';
+                ctx.fillText(pair[0], 58, y + 30);
+
+                ctx.fillStyle = '#0f172a';
+                ctx.font = '500 18px "Noto Sans TC", sans-serif';
+                const valText = String(pair[1]).slice(0, 42);
+                ctx.fillText(valText, 310, y + 30);
+
+                y += rowHeight;
+            });
+
+            // 線上辦理入會加保規定（已勾選同意）
+            y += 24;
+            ctx.fillStyle = '#f8fafc';
+            ctx.strokeStyle = '#cbd5e1';
+            ctx.lineWidth = 1.5;
+            ctx.fillRect(40, y, width - 80, agreeSectionHeight - 16);
+            ctx.strokeRect(40, y, width - 80, agreeSectionHeight - 16);
+
+            ctx.fillStyle = '#0f172a';
+            ctx.font = 'bold 17px "Noto Sans TC", sans-serif';
+            ctx.fillText('線上辦理入會加保規定（本人已詳閱並同意以下事項）：', 58, y + 32);
+
+            let ay = y + 60;
+            ctx.fillStyle = '#334155';
+            ctx.font = '15px "Noto Sans TC", sans-serif';
+            wrappedAgreements.forEach(lines => {
+                lines.forEach(line => {
+                    ctx.fillText(line, 58, ay);
+                    ay += agreeLineHeight;
+                });
+                ay += 6;
+            });
+            y += agreeSectionHeight;
+
+            // 電子簽名區
+            y += 10;
+            ctx.fillStyle = '#334155';
+            ctx.font = 'bold 18px "Noto Sans TC", sans-serif';
+            ctx.fillText('申請人電子簽名：', 40, y + 20);
+
+            ctx.fillStyle = '#f8fafc';
+            ctx.strokeStyle = '#cbd5e1';
+            ctx.lineWidth = 2;
+            ctx.fillRect(40, y + 32, width - 80, 125);
+            ctx.strokeRect(40, y + 32, width - 80, 125);
+
+            const finalize = () => {
+                const footerY = height - 26;
+                ctx.fillStyle = '#64748b';
+                ctx.font = '15px "Noto Sans TC", sans-serif';
+                ctx.fillText('※ 本圖片由線上新入會系統自動產生，請妥善保存或傳送至官方 Line 供核對。', 40, footerY);
+
+                const dataUrl = canvas.toDataURL('image/png');
+                const filename = `入會申請表_${data.fullName}_${data.refId}.png`;
+                if (typeof onReady === 'function') {
+                    onReady(dataUrl, filename);
+                }
+            };
+
+            if (data.signatureData) {
+                const sigImg = new Image();
+                sigImg.onload = () => {
+                    const maxW = width - 120;
+                    const maxH = 105;
+                    const ratio = Math.min(maxW / sigImg.width, maxH / sigImg.height, 1);
+                    const drawW = sigImg.width * ratio;
+                    const drawH = sigImg.height * ratio;
+                    const drawX = 60 + (maxW - drawW) / 2;
+                    const drawY = y + 42 + (maxH - drawH) / 2;
+                    ctx.drawImage(sigImg, drawX, drawY, drawW, drawH);
+                    finalize();
+                };
+                sigImg.onerror = finalize;
+                sigImg.src = data.signatureData;
+            } else {
+                finalize();
+            }
+        }
+
+        // 同步觸發下載（優先使用 Blob URL，提升手機瀏覽器相容性）
+        function triggerImageDownload(dataUrl, filename) {
+            try {
+                const parts = dataUrl.split(',');
+                const byteString = atob(parts[1]);
+                const mimeString = parts[0].split(':')[1].split(';')[0];
+                const ab = new ArrayBuffer(byteString.length);
+                const ia = new Uint8Array(ab);
+                for (let i = 0; i < byteString.length; i++) {
+                    ia[i] = byteString.charCodeAt(i);
+                }
+                const blob = new Blob([ab], { type: mimeString });
+                const blobUrl = URL.createObjectURL(blob);
+
+                const link = document.createElement('a');
+                link.href = blobUrl;
+                link.download = filename;
+                link.rel = 'noopener';
+                document.body.appendChild(link);
+                link.click();
+                document.body.removeChild(link);
+
+                setTimeout(() => URL.revokeObjectURL(blobUrl), 3000);
+            } catch (e) {
+                // 後備方式
+                const link = document.createElement('a');
+                link.href = dataUrl;
+                link.download = filename;
+                document.body.appendChild(link);
+                link.click();
+                document.body.removeChild(link);
+            }
+        }
+
+        function showError(msg) {
+            formErrorText.textContent = msg;
+            formError.classList.remove('hidden');
+            formError.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+
+        form.addEventListener('submit', async function(e) {
+            e.preventDefault();
+            formError.classList.add('hidden');
+
+            const unionName = document.getElementById('selectedUnion').value.trim();
+            const fullName = document.getElementById('fullName').value.trim();
+            const idNumber = document.getElementById('idNumber').value.trim().toUpperCase();
+            const birthDate = document.getElementById('birthDate').value;
+            const phone = document.getElementById('phone').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const address = document.getElementById('address').value.trim();
+            const jobCategory = document.getElementById('jobCategory').value;
+            const salaryLevel = document.getElementById('salaryLevel').value;
+            const billingCycle = document.getElementById('billingCycle').value;
+            const dependentsCount = document.getElementById('dependentsCount').value;
+            const workDesc = document.getElementById('workDesc').value.trim();
+            const occupationalAccidentOnly = document.getElementById('occupationalAccidentOnly').checked ? '是' : '否';
+
+            if (!fullName || !idNumber || !birthDate || !phone || !jobCategory) {
+                showError('請將所有標示 * 的必填欄位填寫完整。');
+                return;
+            }
+            if (!idFrontData || !idBackData) {
+                showError('請拍攝或上傳身分證正本的正面與反面照片。');
+                return;
+            }
+            if (!hasSignature) {
+                showError('請於電子簽名框內完成親筆簽名。');
+                return;
+            }
+            const agreeBoxes = document.querySelectorAll('.agree-checkbox');
+            const allAgreed = Array.from(agreeBoxes).every(cb => cb.checked);
+            if (!allAgreed) {
+                showError('請詳閱並勾選所有「線上辦理入會加保規定」同意項目。');
+                return;
+            }
+
+            const signatureData = sigCanvas.toDataURL('image/png');
+
+            // 產生申請編號（與後端共用）
+            const randomNum = Math.floor(1000 + Math.random() * 9000);
+            const refId = `UN-${new Date().getFullYear()}-${randomNum}`;
+
+            // 建立 URLSearchParams 以 application/x-www-form-urlencoded 傳送，避開 CORS 預檢錯誤
+            const payload = new URLSearchParams({
+                refId,
+                unionName,
+                fullName,
+                idNumber,
+                birthDate,
+                phone,
+                email,
+                address,
+                jobCategory,
+                salaryLevel,
+                billingCycle,
+                dependentsCount,
+                workDesc,
+                occupationalAccidentOnly,
+                idFrontData,
+                idBackData,
+                signatureStatus: '已完成電子簽名',
+                signatureData
+            });
+
+            // 進入送出中狀態
+            submitBtn.disabled = true;
+            submitBtnText.textContent = '資料傳送中，請稍候...';
+
+            try {
+                if (GAS_WEB_APP_URL && GAS_WEB_APP_URL !== 'YOUR_GAS_WEB_APP_URL_HERE') {
+                    await fetch(GAS_WEB_APP_URL, {
+                        method: 'POST',
+                        mode: 'no-cors',
+                        headers: {
+                            'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'
+                        },
+                        body: payload.toString()
+                    });
+                } else {
+                    // 尚未填入 GAS 網址時先進行模擬提示（不阻擋預覽測試）
+                    console.warn('尚未設定 GAS_WEB_APP_URL，目前僅為前端模擬送出。');
+                }
+
+                modalName.textContent = fullName;
+                modalRef.textContent = refId;
+                lastSubmittedData = {
+                    refId,
+                    unionName,
+                    submitTime: new Date().toLocaleString('zh-TW', { hour12: false }),
+                    fullName,
+                    idNumber,
+                    birthDate,
+                    phone,
+                    email,
+                    address,
+                    jobCategory,
+                    salaryLevel,
+                    billingCycle,
+                    dependentsCount,
+                    occupationalAccidentOnly,
+                    workDesc,
+                    signatureData
+                };
+
+                // 預先產生確認單圖片並顯示在彈窗中，確保手機版點擊可立即觸發下載或長按儲存
+                lastReceiptDataUrl = '';
+                lastReceiptFilename = '';
+                receiptPreviewContainer.classList.add('hidden');
+                buildApplicationImage(lastSubmittedData, (dataUrl, filename) => {
+                    lastReceiptDataUrl = dataUrl;
+                    lastReceiptFilename = filename;
+                    receiptPreviewImg.src = dataUrl;
+                    receiptPreviewContainer.classList.remove('hidden');
+                });
+
+                // 顯示成功彈窗
+                successModal.classList.remove('hidden');
+                successModal.classList.add('flex');
+            } catch (err) {
+                console.error(err);
+                showError('傳送資料時發生錯誤，請檢查網路連線或稍後再試。');
+            } finally {
+                submitBtn.disabled = false;
+                submitBtnText.textContent = I18N[currentLang].submit_btn || '送出新入會申請';
+            }
+        });
+
+        // 下載已填寫的申請表單圖片（同步觸發，避免手機瀏覽器攔截）
+        downloadReceiptBtn.addEventListener('click', function() {
+            if (!lastSubmittedData) return;
+            if (lastReceiptDataUrl) {
+                triggerImageDownload(lastReceiptDataUrl, lastReceiptFilename);
+                // 同時捲動到預覽圖片處，方便不支援自動下載的手機環境直接長按儲存
+                receiptPreviewContainer.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            } else {
+                buildApplicationImage(lastSubmittedData, (dataUrl, filename) => {
+                    lastReceiptDataUrl = dataUrl;
+                    lastReceiptFilename = filename;
+                    receiptPreviewImg.src = dataUrl;
+                    receiptPreviewContainer.classList.remove('hidden');
+                    triggerImageDownload(dataUrl, filename);
+                });
+            }
+        });
+
+        // 關閉彈窗並重設表單
+        closeModalBtn.addEventListener('click', function() {
+            successModal.classList.add('hidden');
+            successModal.classList.remove('flex');
+            lastSubmittedData = null;
+            lastReceiptDataUrl = '';
+            lastReceiptFilename = '';
+            receiptPreviewImg.src = '';
+            receiptPreviewContainer.classList.add('hidden');
+            form.reset();
+            toggleSalaryWarning();
+            toggleDependentsWarning();
+            resetIdFront();
+            resetIdBack();
+            clearSignature();
+        });
+
+        // === 背景音樂開關邏輯 (使用 Tone.js 合成輕柔溫暖的環境和弦) ===
+        const bgmToggle = document.getElementById('bgm-toggle');
+        const bgmText = document.getElementById('bgm-text');
+        let isBgmPlaying = false;
+        let bgmSynth = null;
+        let bgmLoop = null;
+
+        function initBgm() {
+            if (bgmSynth) return;
+
+            // 建立柔和的複音合成器，並加上些許空間殘響 (Reverb)
+            const reverb = new Tone.Reverb({ decay: 4, wet: 0.45 }).toDestination();
+            bgmSynth = new Tone.PolySynth(Tone.Synth, {
+                oscillator: { type: 'sine' },
+                envelope: {
+                    attack: 1.2,
+                    decay: 0.8,
+                    sustain: 0.5,
+                    release: 2.5
+                }
+            }).connect(reverb);
+            bgmSynth.volume.value = -16; // 保持輕柔音量不干擾閱讀
+
+            // 溫暖沉穩的和弦進行 (C - Am - F - G)
+            const chords = [
+                ['C4', 'E4', 'G4', 'B4'],
+                ['A3', 'C4', 'E4', 'G4'],
+                ['F3', 'A3', 'C4', 'E4'],
+                ['G3', 'B3', 'D4', 'F4']
+            ];
+            let chordIndex = 0;
+
+            bgmLoop = new Tone.Loop((time) => {
+                bgmSynth.triggerAttackRelease(chords[chordIndex], '2n', time);
+                chordIndex = (chordIndex + 1) % chords.length;
+            }, '1m');
+
+            Tone.Transport.bpm.value = 68;
+        }
+
+        bgmToggle.addEventListener('click', async () => {
+            try {
+                await Tone.start();
+                initBgm();
+
+                isBgmPlaying = !isBgmPlaying;
+                const iconEl = document.getElementById('bgm-icon');
+
+                if (isBgmPlaying) {
+                    bgmLoop.start(0);
+                    Tone.Transport.start();
+                    bgmText.textContent = '播放中';
+                    iconEl.setAttribute('data-lucide', 'volume-2');
+                    iconEl.classList.remove('text-slate-300');
+                    iconEl.classList.add('text-brand-400');
+                } else {
+                    Tone.Transport.pause();
+                    bgmText.textContent = '開啟音樂';
+                    iconEl.setAttribute('data-lucide', 'volume-x');
+                    iconEl.classList.remove('text-brand-400');
+                    iconEl.classList.add('text-slate-300');
+                }
+                lucide.createIcons();
+            } catch (err) {
+                console.error('背景音樂啟動失敗：', err);
+            }
+        });
+    </script>
+</body>
+</html>
